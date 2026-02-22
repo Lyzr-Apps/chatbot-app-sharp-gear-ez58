@@ -1,0 +1,17 @@
+{
+  "agent_name": "Chatbot Agent",
+  "agent_id": "699b66d88e7da3b272b01aa5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "description": "The chatbot's response to the user's message"
+      }
+    },
+    "required": ["response"]
+  }
+}
